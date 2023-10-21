@@ -10,3 +10,5 @@
 ## Setting Configs
 * [[Creating A Setting Config|Creating-A-Setting-Config]]
 * [[Setting Config Objects|Setting-Config-Objects]]
+## Custom Config Types
+* [[Creating A Custom Config Type|Creating-A-Custom-Config-Type]]
