@@ -8,6 +8,9 @@
 * [[Primitive Config Objects|Primitive-Config-Objects]]
 * [[Creating A Simple Registry Config Object|Creating-A-Simple-Registry-Config-Object]]
 * [[Creating A Simple Setting Config Object|Creating-A-Simple-Setting-Config-Object]]
+## Configs
+* [[Introduction To Configs|Introduction-To-Configs]]
+
 ## Setting Configs
 * [[Introduction To Setting Configs|Introduction-To-Setting-Configs]]
 * [[Creating A Setting Config|Creating-A-Setting-Config]]
